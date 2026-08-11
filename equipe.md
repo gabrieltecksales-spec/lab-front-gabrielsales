@@ -11,3 +11,7 @@
 # pessoa-dono/nota.md
 # Nota do Dono
 Pronto para convidar o time.
+
+
+
+AURAA MAIS EGO 67
