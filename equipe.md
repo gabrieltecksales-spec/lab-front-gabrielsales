@@ -7,3 +7,7 @@
 
 ## Frase do grupo
 (escrevam uma frase curta — vamos editar de propósito depois)
+
+# pessoa-dono/nota.md
+# Nota do Dono
+Pronto para convidar o time.
