@@ -6,7 +6,7 @@
 - Dev 2: (nome) — @usuario
 
 ## Frase do grupo
-(escrevam uma frase curta — vamos editar de propósito depois)
+(Juntos somos melhores programadores.)
 
 # pessoa-dono/nota.md
 # Nota do Dono
