@@ -6,7 +6,7 @@
 - Dev 2: (nome) — @usuario
 
 ## Frase do grupo
-(Programar em equipe é melhor.)
+(Juntos somos melhores programadores, porque programar em equipe é melhor.)
 
 # pessoa-dono/nota.md
 # Nota do Dono
